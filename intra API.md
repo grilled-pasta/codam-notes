@@ -1,0 +1,1 @@
+https://translate.intra.42.fr/users/266263/locations_stats/
